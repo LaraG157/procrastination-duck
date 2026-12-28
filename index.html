@@ -10,6 +10,7 @@
             border: 2px solid #222; border-radius: 14px; font-size: 13px; }
   #quit { position: absolute; top: 0; right: 0; -webkit-app-region: no-drag; cursor: pointer; }
   meter { width: 140px; }
+  #pet { -webkit-app-region: no-drag; cursor: pointer; }
   .face { display: none; }
   body[data-face="happy"] .happy,
   body[data-face="worried"] .worried,
@@ -19,7 +20,8 @@
 <body data-face="happy">
   <button id="quit" title="Quit">×</button>
   <div id="bubble">Quack! Let's get to work.</div>
-  <svg width="150" height="150" viewBox="0 0 150 150">
+  <svg id="pet" width="150" height="150" viewBox="0 0 150 150">
+    <title>Open the Duck Diary</title>
     <ellipse cx="75" cy="112" rx="55" ry="33" fill="#ffd93b" stroke="#222" stroke-width="3"/>
     <circle cx="75" cy="58" r="40" fill="#ffd93b" stroke="#222" stroke-width="3"/>
     <ellipse cx="75" cy="73" rx="23" ry="10" fill="#ff922b" stroke="#222" stroke-width="3"/>
