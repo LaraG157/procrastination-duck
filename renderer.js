@@ -16,4 +16,5 @@ window.duck.onProblem(() => {
   bubble.textContent = "I can't see your windows. Check the terminal.";
 });
 
+document.getElementById('pet').addEventListener('click', () => window.duck.openStats());
 document.getElementById('quit').addEventListener('click', () => window.duck.quit());
