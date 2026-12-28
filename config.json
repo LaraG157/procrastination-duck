@@ -1,0 +1,6 @@
+{
+  "distractions": ["youtube", "netflix", "instagram", "tiktok", "reddit", "discord", "steam"],
+  "secondsBetweenChecks": 3,
+  "moodLostPerCheck": 8,
+  "moodGainedPerCheck": 4
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'">
+<style>
+  body { margin: 0; font-family: sans-serif; text-align: center; user-select: none;
+         background: transparent; -webkit-app-region: drag; }
+  #bubble { margin: 8px; padding: 8px; min-height: 34px; background: white; color: #222;
+            border: 2px solid #222; border-radius: 14px; font-size: 13px; }
+  #quit { position: absolute; top: 0; right: 0; -webkit-app-region: no-drag; cursor: pointer; }
+  meter { width: 140px; }
+  .face { display: none; }
+  body[data-face="happy"] .happy,
+  body[data-face="worried"] .worried,
+  body[data-face="devastated"] .devastated { display: inline; }
+</style>
+</head>
+<body data-face="happy">
+  <button id="quit" title="Quit">×</button>
+  <div id="bubble">Quack! Let's get to work.</div>
+  <svg width="150" height="150" viewBox="0 0 150 150">
+    <ellipse cx="75" cy="112" rx="55" ry="33" fill="#ffd93b" stroke="#222" stroke-width="3"/>
+    <circle cx="75" cy="58" r="40" fill="#ffd93b" stroke="#222" stroke-width="3"/>
+    <ellipse cx="75" cy="73" rx="23" ry="10" fill="#ff922b" stroke="#222" stroke-width="3"/>
+    <g class="face happy" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round">
+      <path d="M53 52 q7 -10 14 0"/><path d="M83 52 q7 -10 14 0"/>
+    </g>
+    <g class="face worried" stroke="#222" stroke-width="3" stroke-linecap="round">
+      <circle cx="60" cy="52" r="5"/><circle cx="90" cy="52" r="5"/>
+      <path d="M52 41 L66 36"/><path d="M98 41 L84 36"/>
+    </g>
+    <g class="face devastated">
+      <g stroke="#222" stroke-width="4" stroke-linecap="round">
+        <path d="M53 47 L67 54"/><path d="M97 47 L83 54"/>
+      </g>
+      <g fill="#4dabf7">
+        <ellipse cx="55" cy="66" rx="4" ry="8"/><ellipse cx="95" cy="66" rx="4" ry="8"/>
+      </g>
+    </g>
+  </svg>
+  <br><meter id="meter" min="0" max="100" low="34" high="67" optimum="100" value="100"></meter>
+  <script src="renderer.js"></script>
+</body>
+</html>

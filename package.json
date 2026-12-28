@@ -1,0 +1,13 @@
+{
+  "name": "procrastination-duck",
+  "version": "0.1.0",
+  "description": "A desktop duck that gets sad when you procrastinate",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
